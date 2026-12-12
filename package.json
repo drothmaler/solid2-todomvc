@@ -1,14 +1,24 @@
 {
   "name": "solid-todomvc",
-  "version": "1.0.0",
-  "description": "Solid implementation of TodoMVC",
+  "version": "2.0.0",
+  "description": "Solid 2 implementation of TodoMVC",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "start": "rollup -w -c",
-    "build": "rollup -c --environment production"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "lint": "oxlint src",
+    "test": "playwright test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "keywords": [
     "solid",
+    "solid-js",
     "javascript",
+    "typescript",
     "framework",
     "todomvc"
   ],
@@ -19,26 +29,24 @@
     "type": "git",
     "url": "https://github.com/solidjs/solid-todomvc.git"
   },
-  "private": true,
   "engines": {
-    "node": ">=16.6.1",
-    "npm": ">=7.20.1"
+    "node": ">=22.12.0"
   },
-  "type": "module",
+  "packageManager": "pnpm@10.28.0",
   "dependencies": {
-    "solid-js": "1.7.1"
+    "@solidjs/web": "^2.0.5",
+    "solid-js": "^2.0.5",
+    "todomvc-app-css": "^2.4.3",
+    "todomvc-common": "^1.0.5"
   },
   "devDependencies": {
-    "@babel/core": "^7.21.3",
-    "@babel/preset-typescript": "7.21.0",
-    "@rollup/plugin-babel": "6.0.3",
-    "@rollup/plugin-node-resolve": "15.0.1",
-    "@rollup/plugin-terser": "0.4.0",
-    "@types/node": "^18.15.5",
-    "babel-preset-solid": "1.7.1",
-    "rollup": "3.20.0",
-    "todomvc-app-css": "^2.2.0",
-    "todomvc-common": "^1.0.5",
-    "typescript": "5.0.2"
+    "@playwright/test": "1.63.0",
+    "@solidjs/vite-plugin": "^3.0.1",
+    "@types/node": "^22.20.8",
+    "eslint-plugin-solid": "^0.20.1",
+    "oxlint": "^1.97.0",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
   }
 }
