@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [solid2]
+    branches: [solid2, claude/test-placeholder-red]
   pull_request:
     branches: [solid2]
   workflow_dispatch:
@@ -34,7 +34,7 @@ jobs:
           path: dist
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/solid2'
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/solid2' || github.ref == 'refs/heads/claude/test-placeholder-red')
     needs: check
     runs-on: ubuntu-latest
     permissions:
