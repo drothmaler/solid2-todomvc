@@ -36,7 +36,7 @@
   "dependencies": {
     "@solidjs/web": "^2.0.5",
     "solid-js": "^2.0.5",
-    "todomvc-app-css": "github:drothmaler/todomvc-app-css#f50df92618e17253c6d28d9812078b7973c8d87e",
+    "todomvc-app-css": "github:drothmaler/todomvc-app-css#3bbef74c686a958f89976a98345298458daf81f7",
     "todomvc-common": "^1.0.5"
   },
   "devDependencies": {

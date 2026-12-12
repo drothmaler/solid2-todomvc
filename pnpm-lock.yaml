@@ -15,8 +15,8 @@ importers:
         specifier: ^2.0.5
         version: 2.0.5
       todomvc-app-css:
-        specifier: github:drothmaler/todomvc-app-css#f50df92618e17253c6d28d9812078b7973c8d87e
-        version: https://codeload.github.com/drothmaler/todomvc-app-css/tar.gz/f50df92618e17253c6d28d9812078b7973c8d87e
+        specifier: github:drothmaler/todomvc-app-css#3bbef74c686a958f89976a98345298458daf81f7
+        version: https://codeload.github.com/drothmaler/todomvc-app-css/tar.gz/3bbef74c686a958f89976a98345298458daf81f7
       todomvc-common:
         specifier: ^1.0.5
         version: 1.0.5
@@ -713,8 +713,8 @@ packages:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
 
-  todomvc-app-css@https://codeload.github.com/drothmaler/todomvc-app-css/tar.gz/f50df92618e17253c6d28d9812078b7973c8d87e:
-    resolution: {tarball: https://codeload.github.com/drothmaler/todomvc-app-css/tar.gz/f50df92618e17253c6d28d9812078b7973c8d87e}
+  todomvc-app-css@https://codeload.github.com/drothmaler/todomvc-app-css/tar.gz/3bbef74c686a958f89976a98345298458daf81f7:
+    resolution: {tarball: https://codeload.github.com/drothmaler/todomvc-app-css/tar.gz/3bbef74c686a958f89976a98345298458daf81f7}
     version: 2.4.3
     engines: {node: '>=4'}
 
@@ -1258,7 +1258,7 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
 
-  todomvc-app-css@https://codeload.github.com/drothmaler/todomvc-app-css/tar.gz/f50df92618e17253c6d28d9812078b7973c8d87e: {}
+  todomvc-app-css@https://codeload.github.com/drothmaler/todomvc-app-css/tar.gz/3bbef74c686a958f89976a98345298458daf81f7: {}
 
   todomvc-common@1.0.5: {}
 
