@@ -2,8 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [main, master]
+    branches: [solid2]
   pull_request:
+    branches: [solid2]
   workflow_dispatch:
 
 permissions:
@@ -33,7 +34,7 @@ jobs:
           path: dist
 
   deploy:
-    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/solid2'
     needs: check
     runs-on: ubuntu-latest
     permissions:

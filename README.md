@@ -73,12 +73,20 @@ pnpm test         # Playwright end-to-end tests against the production build
 
 The first `pnpm test` may need a browser: `pnpm exec playwright install chromium`.
 
-## Deployment
+## Branches and deployment
 
-`.github/workflows/ci.yml` runs all checks on every push and pull request and deploys the build
-to GitHub Pages from the default branch. Enable it once under _Settings → Pages → Build and
-deployment → Source: GitHub Actions_. The build uses relative asset URLs, so `dist/` can be
-served from any path.
+- `solid2` holds this Solid 2 version; it is built and deployed from there.
+- `master` stays an unchanged mirror of upstream
+  [solidjs/solid-todomvc](https://github.com/solidjs/solid-todomvc) for syncing.
+
+`.github/workflows/ci.yml` runs all checks on pushes to `solid2` and on pull requests into it, and
+deploys pushes to `solid2` to GitHub Pages. Setup, once:
+
+1. _Settings → Pages → Build and deployment → Source:_ **GitHub Actions**.
+2. _Settings → Environments → github-pages → Deployment branches and tags:_ add `solid2` (by
+   default only the default branch may deploy).
+
+The build uses relative asset URLs, so `dist/` can be served from any path.
 
 ## Credit
 
